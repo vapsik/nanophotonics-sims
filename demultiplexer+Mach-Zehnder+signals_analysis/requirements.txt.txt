@@ -1,0 +1,8 @@
+# Testitud nende versioonidega (Python 3.12)
+numpy>=2.0
+scipy>=1.11
+matplotlib>=3.8
+numba>=0.60
+ceviche==0.1.3
+autograd>=1.6
+jupyter
