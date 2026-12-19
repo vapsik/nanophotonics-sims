@@ -1,13 +1,13 @@
 # Nanophotonic simulations showcase
 
-## 1. Light scattering on a gold flake (FDTD, Meep)
+## 1. Light scattering on a silver flake (FDTD, Meep)
 
-Folder: `gold_flake+meep/`
+Folder: `silver_flake+meep/`
 
 Meep is distributed through conda-forge for Linux and macOS. On Windows, use WSL.
 
 ```bash
-cd gold_flake+meep
+cd silver_flake+meep
 conda env create -f environment.yml
 conda activate meep
 ```
